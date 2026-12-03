@@ -233,7 +233,7 @@ def feedback_panel():
         )
 
 
-st.set_page_config(page_title="AggieRoute", page_icon="🚗", layout="wide")
+st.set_page_config(page_title="AggieRoute", layout="wide")
 if "trip" not in st.session_state:
     st.session_state.trip = Trip()
     st.session_state.records = []
